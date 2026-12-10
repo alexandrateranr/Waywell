@@ -1,0 +1,15 @@
+---
+description: WayWell mobile wellness app architecture, design tokens, and screen conventions
+globs: ["src/**/*"]
+alwaysApply: true
+---
+
+# WayWell Project Rules
+
+- **Viewport & Layout:** Design and build mobile-first screens inside a `393 × 852` mobile viewport shell (`h-dvh w-full` on mobile, `sm:h-[852px] sm:w-[393px] sm:rounded-[36px]` on desktop).
+- **Color Tokens & Fonts:** Use the project's Tailwind v4 design tokens (`bg-oat` `#F7F6F2`, `bg-sage` `#2D5A43`, `bg-sage-soft` `#E6F4EA`, `text-ink` `#1C2420`, `text-muted` `#5C6661`, `border-border` `#E6E4DD`) with `Plus Jakarta Sans` for headings/display (`font-display`) and `Inter` for body/UI (`font-sans`).
+- **Routing & State:** Manage top-level screen transitions cleanly in `src/App.tsx` and keep navigation callbacks typed and consistent across `src/screens/*` and `src/components/BottomNav.tsx`.
+- **File Naming:** Use singular screen component names matching imports (e.g., `GuidesScreen.tsx`, `ProductDecodeScreen.tsx`, `PlanQuizScreen.tsx`, `LoseWeightPlanScreen.tsx`, `GainMusclePlanScreen.tsx`, `EatHealthyPlanScreen.tsx`, `HomeScreen.tsx`, `IntroScreen.tsx`).
+- **Scan Experience:** Preserve the green camera scanner experience in `HomeScreen` when opening barcode scan, and connect decoded product breakdowns to `ProductDecodeScreen.tsx`.---
+
+---

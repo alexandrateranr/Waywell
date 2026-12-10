@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@source "./**/*.{tsx,ts}";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Inter", sans-serif;
+
+  --color-oat: #F7F6F2;
+  --color-sage: #2D5A43;
+  --color-sage-soft: #E6F4EA;
+  --color-ink: #1C2420;
+  --color-muted: #5C6661;
+  --color-border: #E6E4DD;
+  --color-amber-bg: #FEF3C7;
+  --color-amber-text: #92400E;
+  --color-pill: #ECEAE3;
+  --color-sage-mist: #E8F0EC;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background-color: #111312;
+  color: #1C2420;
+  font-family: var(--font-sans);
+  margin: 0;
+}
+
+@keyframes waywellFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
