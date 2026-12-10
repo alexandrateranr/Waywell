@@ -1,5 +1,6 @@
 @import "tailwindcss";
-@source "./**/*.{tsx,ts}";
+@source "../**/*.{tsx,ts}";
+@source "../index.html";
 
 @theme {
   --font-display: "Plus Jakarta Sans", sans-serif;
